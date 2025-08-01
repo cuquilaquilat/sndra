@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I miss You</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Envelope Section -->
+        <div class="envelope-wrapper">
+            <div class="envelope" id="envelope">
+                <div class="flap"></div>
+                <div class="body"></div>
+                <p class="open-text">Click to Open 💌</p>
+            </div>
+        </div>
+
+        <!-- Love Story Section (Initially Hidden) -->
+        <div class="story hidden" id="story">
+            <h1>I miss You 💖</h1>
+            <p class="intro">Im sorry, my love. I never meant to hurt you — and I regret it every single day</p>
+
+            <!-- Swipeable Image Gallery -->
+            <div class="slider-container">
+                <div class="slider">
+                    <img src="images/bc2631af-d716-4ca3-bb15-69a6213eb5d9.jfif" class="slide" alt="Memory 1">
+                    <img src="images/17c8a45d-4bc2-4d81-b9ce-3efe47bbe0d5.jfif" class="slide" alt="Memory 2">
+                    <img src="images/1ac22e75-2e44-4528-b898-8b71cc030f22.jfif" class="slide" alt="Memory 3">
+                    <img src="images/bc2631af-d716-4ca3-bb15-69a6213eb5d9.jfif" class="slide" alt="Memory 4">
+                </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <button class="prev-btn" onclick="prevSlide()">❮</button>
+            <button class="next-btn" onclick="nextSlide()">❯</button>
+
+            <!-- Question Box -->
+            <div class="question-box">
+                <p>"Sorry"?</p>
+                <button class="yes-btn" id="yes-btn" onclick="onYesClick()">Yes</button>
+                <button class="no-btn" id="no-btn" onclick="onNoClick()">No</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
